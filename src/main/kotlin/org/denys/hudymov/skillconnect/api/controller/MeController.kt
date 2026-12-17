@@ -17,7 +17,7 @@ class MeController(
 ) {
     @GetMapping("/me")
     fun getGreeting(@AuthenticationPrincipal jwt: Jwt): ResponseEntity<UserProfileDto> {
-        val user = userProfileService.findUserOrCreate(jwt);
+        val user = userProfileService.findUserOrCreate(jwt)
 
         return ResponseEntity.ok()
             .body(user?.let { userProfileMapper.userProfileToUserProfileDto(it) })
