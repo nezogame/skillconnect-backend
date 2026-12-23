@@ -5,7 +5,9 @@ import org.denys.hudymov.skillconnect.persistance.entities.UserProfile
 import org.denys.hudymov.skillconnect.persistance.repos.UserProfileRepository
 import org.springframework.security.oauth2.core.oidc.StandardClaimNames
 import org.springframework.security.oauth2.jwt.Jwt
+import org.springframework.stereotype.Service
 
+@Service
 class UserProfileService(
     private val userRepo: UserProfileRepository
 ) {
